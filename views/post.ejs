@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+<article class="post-detail">
+  <div class="meta">
+    <span class="tag"><%= post.tag %></span>
+    <span><%= post.createdAt %> · <%= post.author %></span>
+  </div>
+  <h1><%= post.title %></h1>
+  <p class="body-copy"><%= post.content %></p>
+  <div class="actions">
+    <a class="btn-secondary" href="/">← Back to Feed</a>
+    <a class="btn-primary" href="/posts/<%= post.id %>/edit">Edit Post</a>
+  </div>
+</article>
+
+<%- include("partials/footer") %>

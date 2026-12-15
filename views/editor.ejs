@@ -1,0 +1,20 @@
+<%- include("partials/header") %>
+
+<section class="editor-card">
+  <h1><%= post && post.id ? "Edit Post" : "Create New Post" %></h1>
+  <% if (error) { %><p class="error"><%= error %></p><% } %>
+  <form action="<%= post && post.id ? `/posts/${post.id}/edit` : '/posts' %>" method="POST">
+    <label>Title <input name="title" required maxlength="140" value="<%= post ? post.title : '' %>" /></label>
+    <div class="row">
+      <label>Author <input name="author" maxlength="80" value="<%= post ? post.author : 'Saptarshi Sadhu' %>" /></label>
+      <label>Tag <input name="tag" maxlength="32" value="<%= post ? post.tag : 'Engineering' %>" /></label>
+    </div>
+    <label>Content <textarea name="content" rows="8" required maxlength="4000"><%= post ? post.content : '' %></textarea></label>
+    <div class="actions">
+      <button type="submit" class="btn-primary"><%= post && post.id ? "Save Changes" : "Publish Post" %></button>
+      <a class="btn-secondary" href="/">Cancel</a>
+    </div>
+  </form>
+</section>
+
+<%- include("partials/footer") %>

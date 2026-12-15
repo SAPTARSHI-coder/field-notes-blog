@@ -1,0 +1,24 @@
+:root { --bg:#faf6f0; --card:#fff; --ink:#241e1a; --muted:#685d54; --accent:#b84b24; --border:#e4d8c8; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 1.25rem; }
+.topbar { background: #fff; border-bottom: 1px solid var(--border); }
+.topbar-inner { display:flex; align-items:center; justify-content:space-between; }
+.brand { font-family: Georgia, serif; font-size: 1.4rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+.btn-primary { background: var(--accent); color:#fff; border:none; padding:0.55rem 1.1rem; border-radius:8px; text-decoration:none; font-weight:600; cursor:pointer; }
+.btn-secondary { background:#fff; color:var(--ink); border:1px solid var(--border); padding:0.55rem 1.1rem; border-radius:8px; text-decoration:none; font-weight:600; }
+.filter-bar { display:flex; gap:0.5rem; flex-wrap:wrap; margin: 0.75rem 0 1.25rem; }
+.chip { text-decoration:none; color:var(--muted); border:1px solid var(--border); background:#fff; padding:0.3rem 0.75rem; border-radius:999px; font-size:0.88rem; }
+.chip.active { background: var(--accent); color:#fff; border-color: var(--accent); }
+.post-card, .post-detail, .editor-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
+.meta { display:flex; gap:0.75rem; align-items:center; font-size:0.86rem; color:var(--muted); margin-bottom:0.5rem; }
+.tag { background:#f4e3d6; color:var(--accent); padding:0.15rem 0.55rem; border-radius:999px; font-weight:600; }
+h2 a { color: var(--ink); text-decoration:none; font-family: Georgia, serif; }
+.actions { display:flex; gap:1rem; align-items:center; margin-top:1rem; }
+.actions a { color: var(--accent); font-weight:600; text-decoration:none; }
+.link-danger { background:none; border:none; color:#b42318; font-weight:600; cursor:pointer; padding:0; font-size:0.95rem; }
+label { display:block; font-weight:600; margin-bottom:1rem; }
+input, textarea { width:100%; margin-top:0.35rem; padding:0.65rem; border:1px solid var(--border); border-radius:8px; font:inherit; }
+.row { display:grid; grid-template-columns: 1fr 1fr; gap:1rem; }
+.error { color:#b42318; font-weight:600; }
+.footer { text-align:center; padding:2rem 1rem; color:var(--muted); font-size:0.86rem; }

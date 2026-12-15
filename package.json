@@ -1,0 +1,15 @@
+{
+  "name": "field-notes-blog",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  },
+  "description": "Full CRUD Express + EJS editorial blog web application with tag filtering, input sanitization, and XSS-safe rendering",
+  "license": "MIT"
+}
